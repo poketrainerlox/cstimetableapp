@@ -1,0 +1,7 @@
+customtkinter
+mysql-connector-python
+requests
+fpdf
+pandas
+openpyxl
+pillow
